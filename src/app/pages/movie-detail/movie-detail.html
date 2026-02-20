@@ -1,0 +1,285 @@
+<main class="min-h-screen bg-black text-white">
+  <!-- Loading -->
+  @if (isLoading()) {
+    <div class="flex justify-center items-center min-h-screen">
+      <div
+        class="w-10 h-10 border-4 border-gray-700 border-t-red-600 rounded-full animate-spin"
+      ></div>
+    </div>
+  }
+
+  <!-- Error -->
+  @else if (hasError()) {
+    <div class="flex flex-col items-center justify-center min-h-screen gap-4">
+      <p class="text-gray-400 text-lg">Failed to load movie.</p>
+      <button
+        class="bg-red-600 text-white px-6 py-2 rounded-md text-sm hover:bg-red-700 transition-colors"
+        (click)="goBack()"
+      >
+        Go Back
+      </button>
+    </div>
+  } @else if (movie()) {
+    <!-- ─── Hero / Backdrop ─────────────────────────────────── -->
+    <section
+      class="relative w-full h-[55vh] md:h-[70vh] bg-cover bg-center bg-no-repeat"
+      [style.backgroundImage]="'url(' + movie()!.backdrop_url + ')'"
+    >
+      <!-- Overlays -->
+      <div class="absolute inset-0 bg-linear-to-t from-black via-black/60 to-black/20"></div>
+      <div class="absolute inset-0 bg-linear-to-r from-black/50 to-transparent"></div>
+
+      <!-- Back button -->
+      <button
+        class="absolute top-24 left-4 sm:left-8 lg:left-12 z-10 flex items-center gap-2 text-gray-300 hover:text-white transition-colors"
+        (click)="goBack()"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M15 19l-7-7 7-7"
+          />
+        </svg>
+        <span class="text-sm">Back</span>
+      </button>
+
+      <!-- Hero content -->
+      <div class="absolute bottom-0 left-0 right-0 px-4 sm:px-8 lg:px-12 pb-10 max-w-3xl">
+        <!-- Tagline -->
+        <p class="text-red-500 text-xs font-semibold uppercase tracking-widest mb-2">
+          {{ movie()!.tagline }}
+        </p>
+
+        <!-- Title -->
+        <h1
+          class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-none mb-4"
+        >
+          {{ movie()!.title }}
+        </h1>
+
+        <!-- Meta row -->
+        <div class="flex items-center gap-2 flex-wrap mb-4">
+          <span class="border border-gray-500 text-gray-300 text-xs px-1.5 py-0.5 rounded">
+            {{ movie()!.maturity_rating }}
+          </span>
+          <span class="text-gray-300 text-sm">{{ movie()!.release_year }}</span>
+          <span class="text-gray-500">•</span>
+          <span class="text-gray-300 text-sm">{{ movie()!.duration }}</span>
+          <span class="text-gray-500">•</span>
+          <div class="flex items-center gap-1">
+            <svg class="w-3.5 h-3.5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+              />
+            </svg>
+            <span class="text-white text-sm font-semibold">{{ movie()!.rating }}</span>
+          </div>
+          <span class="text-gray-500">•</span>
+          <span class="bg-blue-900/60 text-blue-300 text-xs px-2 py-0.5 rounded font-medium">
+            {{ movie()!.quality }}
+          </span>
+        </div>
+
+        <!-- Overview -->
+        <p class="text-gray-300 text-sm leading-relaxed line-clamp-3 max-w-xl mb-6">
+          {{ movie()!.overview }}
+        </p>
+
+        <!-- Action buttons -->
+        <div class="flex items-center gap-3 flex-wrap">
+          <button
+            class="flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-2.5 rounded-md transition-colors text-sm"
+          >
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            Play Movie
+          </button>
+
+          <button
+            class="flex items-center gap-2 bg-gray-700/70 hover:bg-gray-700 text-white font-semibold px-6 py-2.5 rounded-md transition-colors text-sm"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+              />
+            </svg>
+            Download
+          </button>
+
+          <!-- Favorite toggle -->
+          <button
+            class="flex items-center justify-center w-10 h-10 rounded-full border border-gray-600 hover:border-white transition-colors"
+            (click)="toggleFavorite()"
+            [attr.aria-label]="isFavorite() ? 'Remove from favorites' : 'Add to favorites'"
+          >
+            <svg
+              class="w-5 h-5 transition-colors duration-200"
+              [class]="isFavorite() ? 'text-red-500 fill-red-500' : 'text-white fill-none'"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Body ───────────────────────────────────────────── -->
+    <div class="px-4 sm:px-8 lg:px-12 py-12 max-w-screen-2xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+        <!-- Left col — synopsis, rating, cast -->
+        <div class="lg:col-span-2 space-y-12">
+          <!-- Synopsis -->
+          <div>
+            <h2 class="text-white text-lg font-semibold flex items-center gap-2 mb-4">
+              <span class="w-1 h-5 bg-red-600 rounded-full inline-block"></span>
+              Synopsis
+            </h2>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              {{ movie()!.synopsis }}
+            </p>
+          </div>
+
+          <!-- Rating breakdown -->
+          <div>
+            <h2 class="text-white text-lg font-semibold flex items-center gap-2 mb-6">
+              <span class="w-1 h-5 bg-red-600 rounded-full inline-block"></span>
+              Rating
+            </h2>
+            <div class="flex items-start gap-8">
+              <!-- Big number -->
+              <div class="text-center shrink-0">
+                <p class="text-5xl font-extrabold text-white">{{ movie()!.rating }}</p>
+                <!-- Stars -->
+                <div class="flex items-center gap-0.5 mt-2 justify-center">
+                  @for (star of [1, 2, 3, 4, 5]; track star) {
+                    <svg
+                      class="w-4 h-4"
+                      [class]="
+                        star <= Math.round(movie()!.rating / 2)
+                          ? 'text-yellow-400'
+                          : 'text-gray-700'
+                      "
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"
+                      />
+                    </svg>
+                  }
+                </div>
+                <p class="text-gray-500 text-xs mt-1">{{ movie()!.review_count }} reviews</p>
+              </div>
+
+              <!-- Breakdown bars -->
+              <div class="flex-1 space-y-2">
+                @for (bar of movie()!.rating_breakdown.slice().reverse(); track bar.stars) {
+                  <div class="flex items-center gap-3">
+                    <span class="text-gray-500 text-xs w-3 text-right">{{ bar.stars }}</span>
+                    <div class="flex-1 bg-gray-800 rounded-full h-1.5">
+                      <div
+                        class="bg-red-600 h-1.5 rounded-full transition-all duration-500"
+                        [style.width]="bar.percentage + '%'"
+                      ></div>
+                    </div>
+                    <span class="text-gray-500 text-xs w-6">{{ bar.percentage }}%</span>
+                  </div>
+                }
+              </div>
+            </div>
+          </div>
+
+          <!-- Cast & Crew -->
+          <div>
+            <h2 class="text-white text-lg font-semibold flex items-center gap-2 mb-6">
+              <span class="w-1 h-5 bg-red-600 rounded-full inline-block"></span>
+              Cast & Crew
+            </h2>
+            <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-4">
+              @for (member of movie()!.cast; track member.id) {
+                <div class="text-center">
+                  <img
+                    [src]="member.photo_url"
+                    [alt]="member.name"
+                    class="w-16 h-16 rounded-full object-cover mx-auto mb-2 border-2 border-gray-800"
+                  />
+                  <p class="text-white text-xs font-medium leading-tight">{{ member.name }}</p>
+                  <p class="text-gray-500 text-xs mt-0.5">{{ member.character }}</p>
+                </div>
+              }
+            </div>
+          </div>
+        </div>
+
+        <!-- Right col — movie info + more like this -->
+        <div class="space-y-10">
+          <!-- Movie info panel -->
+          <div class="bg-gray-900/60 rounded-xl p-5 space-y-5">
+            <div>
+              <p class="text-red-500 text-xs font-semibold uppercase tracking-wider mb-1">
+                Director
+              </p>
+              <p class="text-white text-sm">{{ movie()!.director }}</p>
+            </div>
+            <div>
+              <p class="text-red-500 text-xs font-semibold uppercase tracking-wider mb-1">Writer</p>
+              <p class="text-white text-sm">{{ movie()!.writer }}</p>
+            </div>
+            <div>
+              <p class="text-red-500 text-xs font-semibold uppercase tracking-wider mb-2">Genres</p>
+              <div class="flex flex-wrap gap-2">
+                @for (genre of movie()!.genres; track genre) {
+                  <span class="bg-gray-800 text-gray-300 text-xs px-3 py-1 rounded-full">
+                    {{ genre }}
+                  </span>
+                }
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div>
+                <p class="text-red-500 text-xs font-semibold uppercase tracking-wider mb-1">
+                  Language
+                </p>
+                <p class="text-white text-sm">{{ movie()!.language }}</p>
+              </div>
+              <div>
+                <p class="text-red-500 text-xs font-semibold uppercase tracking-wider mb-1">
+                  Audio
+                </p>
+                <p class="text-white text-sm">{{ movie()!.audio }}</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- More Like This -->
+          @if (similarMovies().length > 0) {
+            <div>
+              <h2 class="text-white text-lg font-semibold flex items-center gap-2 mb-4">
+                <span class="w-1 h-5 bg-red-600 rounded-full inline-block"></span>
+                More Like This
+              </h2>
+              <div class="grid grid-cols-2 gap-3">
+                @for (similar of similarMovies(); track similar.id) {
+                  <app-movie-card [movie]="similar" />
+                }
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  }
+</main>

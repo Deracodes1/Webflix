@@ -1,0 +1,88 @@
+<main class="min-h-screen bg-black text-white pt-24 pb-16">
+  <div class="max-w-screen-2xl mx-auto px-4 sm:px-8 lg:px-12">
+    <!-- Header -->
+    <div class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-white">My List</h1>
+      <p class="text-gray-500 text-sm mt-1">
+        @if (!isLoading() && favoriteMovies().length > 0) {
+          {{ favoriteMovies().length }} title{{ favoriteMovies().length === 1 ? '' : 's' }} saved to
+          your favorites
+        }
+      </p>
+    </div>
+
+    <!-- Loading -->
+    @if (isLoading()) {
+      <div class="flex justify-center items-center py-32">
+        <div
+          class="w-10 h-10 border-4 border-gray-700 border-t-red-600 rounded-full animate-spin"
+        ></div>
+      </div>
+    }
+
+    <!-- Error -->
+    @else if (hasError()) {
+      <div class="flex flex-col items-center justify-center py-32 gap-4 text-center">
+        <svg class="w-12 h-12 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"
+          />
+        </svg>
+        <p class="text-gray-400 text-lg">Something went wrong loading your list.</p>
+        <button
+          class="bg-red-600 text-white px-6 py-2 rounded-md text-sm hover:bg-red-700 transition-colors"
+          (click)="loadFavorites()"
+        >
+          Retry
+        </button>
+      </div>
+    }
+
+    <!-- Empty state -->
+    @else if (favoriteMovies().length === 0) {
+      <div class="flex flex-col items-center justify-center py-32 gap-5 text-center">
+        <div class="w-20 h-20 rounded-full bg-gray-900 flex items-center justify-center">
+          <svg
+            class="w-10 h-10 text-gray-700"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+            />
+          </svg>
+        </div>
+        <div>
+          <p class="text-white text-xl font-semibold">Your list is empty</p>
+          <p class="text-gray-500 text-sm mt-1">
+            Add movies by clicking the heart icon on any title
+          </p>
+        </div>
+        <button
+          class="bg-red-600 text-white px-6 py-2.5 rounded-md text-sm font-medium hover:bg-red-700 transition-colors"
+          (click)="browsMovies()"
+        >
+          Browse Movies
+        </button>
+      </div>
+    }
+
+    <!-- Favorites grid -->
+    @else {
+      <div
+        class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4"
+      >
+        @for (movie of favoriteMovies(); track movie.id) {
+          <app-movie-card [movie]="movie" (favoriteToggled)="onFavoriteToggled($event)" />
+        }
+      </div>
+    }
+  </div>
+</main>

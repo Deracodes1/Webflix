@@ -1,0 +1,1314 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Interstellar",
+      "tagline": "A Christopher Nolan Film",
+      "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "synopsis": "In a near future where Earth is suffering from a global famine caused by a mysterious blight, former NASA pilot Joseph Cooper is recruited for a desperate mission. Traveling through a wormhole near Saturn, he and a team of researchers must explore three potential planets in another galaxy to ensure humanity's survival. But the laws of physics and the effects of time dilation mean that every hour spent on these distant worlds equals years back on Earth, forcing Cooper to choose between the fate of the human race and the promise to return to his children.",
+      "poster_url": "https://picsum.photos/seed/interstellar/400/600",
+      "backdrop_url": "https://picsum.photos/seed/interstellar-bg/1400/800",
+      "release_year": 2014,
+      "duration": "2h 49m",
+      "maturity_rating": "PG-13",
+      "quality": "UHD 4K",
+      "rating": 8.7,
+      "review_count": "1.2M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 70
+        },
+        {
+          "stars": 4,
+          "percentage": 18
+        },
+        {
+          "stars": 3,
+          "percentage": 7
+        },
+        {
+          "stars": 2,
+          "percentage": 3
+        },
+        {
+          "stars": 1,
+          "percentage": 2
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Adventure"
+      ],
+      "director": "Christopher Nolan",
+      "writer": "Jonathan Nolan, Christopher Nolan",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 101,
+          "name": "Matthew McConaughey",
+          "character": "Cooper",
+          "photo_url": "https://picsum.photos/seed/mcconaughey/150/150"
+        },
+        {
+          "id": 102,
+          "name": "Anne Hathaway",
+          "character": "Amelia Brand",
+          "photo_url": "https://picsum.photos/seed/hathaway/150/150"
+        },
+        {
+          "id": 103,
+          "name": "Jessica Chastain",
+          "character": "Murph",
+          "photo_url": "https://picsum.photos/seed/chastain/150/150"
+        },
+        {
+          "id": 104,
+          "name": "Michael Caine",
+          "character": "Professor Brand",
+          "photo_url": "https://picsum.photos/seed/caine/150/150"
+        },
+        {
+          "id": 105,
+          "name": "Matt Damon",
+          "character": "Mann",
+          "photo_url": "https://picsum.photos/seed/damon/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        2,
+        5,
+        7,
+        10
+      ],
+      "is_featured": true,
+      "is_trending": true,
+      "is_recommended": false
+    },
+    {
+      "id": 2,
+      "title": "The Dark Knight",
+      "tagline": "A Christopher Nolan Film",
+      "overview": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "synopsis": "Batman raises the stakes in his war on crime. With the help of Lieutenant Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague Gotham City. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known as The Joker, who thrusts Gotham into anarchy and forces Batman closer to crossing the fine line between hero and vigilante.",
+      "poster_url": "https://picsum.photos/seed/darkknight/400/600",
+      "backdrop_url": "https://picsum.photos/seed/darkknight-bg/1400/800",
+      "release_year": 2008,
+      "duration": "2h 32m",
+      "maturity_rating": "PG-13",
+      "quality": "UHD 4K",
+      "rating": 9,
+      "review_count": "2.7M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 82
+        },
+        {
+          "stars": 4,
+          "percentage": 12
+        },
+        {
+          "stars": 3,
+          "percentage": 4
+        },
+        {
+          "stars": 2,
+          "percentage": 1
+        },
+        {
+          "stars": 1,
+          "percentage": 1
+        }
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "director": "Christopher Nolan",
+      "writer": "Jonathan Nolan, Christopher Nolan",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 201,
+          "name": "Christian Bale",
+          "character": "Bruce Wayne",
+          "photo_url": "https://picsum.photos/seed/bale/150/150"
+        },
+        {
+          "id": 202,
+          "name": "Heath Ledger",
+          "character": "The Joker",
+          "photo_url": "https://picsum.photos/seed/ledger/150/150"
+        },
+        {
+          "id": 203,
+          "name": "Aaron Eckhart",
+          "character": "Harvey Dent",
+          "photo_url": "https://picsum.photos/seed/eckhart/150/150"
+        },
+        {
+          "id": 204,
+          "name": "Michael Caine",
+          "character": "Alfred",
+          "photo_url": "https://picsum.photos/seed/caine2/150/150"
+        },
+        {
+          "id": 205,
+          "name": "Maggie Gyllenhaal",
+          "character": "Rachel Dawes",
+          "photo_url": "https://picsum.photos/seed/gyllenhaal/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        1,
+        3,
+        6,
+        11
+      ],
+      "is_featured": false,
+      "is_trending": true,
+      "is_recommended": false
+    },
+    {
+      "id": 3,
+      "title": "Inception",
+      "tagline": "Your mind is the scene of the crime",
+      "overview": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+      "synopsis": "Dom Cobb is a skilled thief, the absolute best in the dangerous art of extraction: stealing valuable secrets from deep within the subconscious during the dream state. Cobb's rare ability has made him a coveted player in this treacherous new world of corporate espionage, but it has also made him an international fugitive and cost him everything he has ever loved. Now Cobb is being offered a chance at redemption. One final job could give him his life back but only if he can accomplish the impossible — inception.",
+      "poster_url": "https://picsum.photos/seed/inception/400/600",
+      "backdrop_url": "https://picsum.photos/seed/inception-bg/1400/800",
+      "release_year": 2010,
+      "duration": "2h 28m",
+      "maturity_rating": "PG-13",
+      "quality": "UHD 4K",
+      "rating": 8.8,
+      "review_count": "2.1M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 75
+        },
+        {
+          "stars": 4,
+          "percentage": 16
+        },
+        {
+          "stars": 3,
+          "percentage": 6
+        },
+        {
+          "stars": 2,
+          "percentage": 2
+        },
+        {
+          "stars": 1,
+          "percentage": 1
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "director": "Christopher Nolan",
+      "writer": "Christopher Nolan",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 301,
+          "name": "Leonardo DiCaprio",
+          "character": "Cobb",
+          "photo_url": "https://picsum.photos/seed/dicaprio/150/150"
+        },
+        {
+          "id": 302,
+          "name": "Joseph Gordon-Levitt",
+          "character": "Arthur",
+          "photo_url": "https://picsum.photos/seed/gordon/150/150"
+        },
+        {
+          "id": 303,
+          "name": "Elliot Page",
+          "character": "Ariadne",
+          "photo_url": "https://picsum.photos/seed/page/150/150"
+        },
+        {
+          "id": 304,
+          "name": "Tom Hardy",
+          "character": "Eames",
+          "photo_url": "https://picsum.photos/seed/hardy/150/150"
+        },
+        {
+          "id": 305,
+          "name": "Ken Watanabe",
+          "character": "Saito",
+          "photo_url": "https://picsum.photos/seed/watanabe/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "is_featured": false,
+      "is_trending": true,
+      "is_recommended": true
+    },
+    {
+      "id": 4,
+      "title": "The Matrix",
+      "tagline": "Free your mind",
+      "overview": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+      "synopsis": "Thomas A. Anderson is a man living two lives. By day he is an average computer programmer and by night a hacker known as Neo. Neo has always questioned his reality, but the truth is far beyond his imagination. Neo finds himself targeted by the police when he is contacted by Morpheus, a legendary computer hacker branded a terrorist by the government. Morpheus awakens Neo to the real world — a ravaged wasteland where most of humanity have been captured by a race of machines that live off of the humans' body heat and electrical activity.",
+      "poster_url": "https://picsum.photos/seed/matrix/400/600",
+      "backdrop_url": "https://picsum.photos/seed/matrix-bg/1400/800",
+      "release_year": 1999,
+      "duration": "2h 16m",
+      "maturity_rating": "R",
+      "quality": "HD",
+      "rating": 8.7,
+      "review_count": "1.9M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 72
+        },
+        {
+          "stars": 4,
+          "percentage": 17
+        },
+        {
+          "stars": 3,
+          "percentage": 7
+        },
+        {
+          "stars": 2,
+          "percentage": 2
+        },
+        {
+          "stars": 1,
+          "percentage": 2
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "director": "The Wachowskis",
+      "writer": "Lilly Wachowski, Lana Wachowski",
+      "language": "English CC",
+      "audio": "Dolby Digital",
+      "cast": [
+        {
+          "id": 401,
+          "name": "Keanu Reeves",
+          "character": "Neo",
+          "photo_url": "https://picsum.photos/seed/reeves/150/150"
+        },
+        {
+          "id": 402,
+          "name": "Laurence Fishburne",
+          "character": "Morpheus",
+          "photo_url": "https://picsum.photos/seed/fishburne/150/150"
+        },
+        {
+          "id": 403,
+          "name": "Carrie-Anne Moss",
+          "character": "Trinity",
+          "photo_url": "https://picsum.photos/seed/moss/150/150"
+        },
+        {
+          "id": 404,
+          "name": "Hugo Weaving",
+          "character": "Agent Smith",
+          "photo_url": "https://picsum.photos/seed/weaving/150/150"
+        },
+        {
+          "id": 405,
+          "name": "Joe Pantoliano",
+          "character": "Cypher",
+          "photo_url": "https://picsum.photos/seed/pantoliano/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        3,
+        5,
+        9,
+        13
+      ],
+      "is_featured": false,
+      "is_trending": true,
+      "is_recommended": false
+    },
+    {
+      "id": 5,
+      "title": "Pulp Fiction",
+      "tagline": "Just because you are a character doesn't mean you have character",
+      "overview": "The lives of two mob hitmen, a boxer, a gangster and his wife intertwine in four tales of violence and redemption.",
+      "synopsis": "Jules Winnfield and Vincent Vega are two hitmen who are out to retrieve a suitcase stolen from their employer, mob boss Marsellus Wallace. Wallace has also asked Vincent to take his wife Mia out a few days later when Wallace himself will be out of town. Butch Coolidge is an aging boxer who is paid by Wallace to lose his fight. The lives of these seemingly unrelated people are woven together comprising of a series of funny, bizarre and uncalled-for incidents.",
+      "poster_url": "https://picsum.photos/seed/pulpfiction/400/600",
+      "backdrop_url": "https://picsum.photos/seed/pulpfiction-bg/1400/800",
+      "release_year": 1994,
+      "duration": "2h 34m",
+      "maturity_rating": "R",
+      "quality": "HD",
+      "rating": 8.9,
+      "review_count": "2.0M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 78
+        },
+        {
+          "stars": 4,
+          "percentage": 14
+        },
+        {
+          "stars": 3,
+          "percentage": 5
+        },
+        {
+          "stars": 2,
+          "percentage": 2
+        },
+        {
+          "stars": 1,
+          "percentage": 1
+        }
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Quentin Tarantino",
+      "writer": "Quentin Tarantino",
+      "language": "English CC",
+      "audio": "Dolby Digital",
+      "cast": [
+        {
+          "id": 501,
+          "name": "John Travolta",
+          "character": "Vincent Vega",
+          "photo_url": "https://picsum.photos/seed/travolta/150/150"
+        },
+        {
+          "id": 502,
+          "name": "Samuel L. Jackson",
+          "character": "Jules Winnfield",
+          "photo_url": "https://picsum.photos/seed/jackson/150/150"
+        },
+        {
+          "id": 503,
+          "name": "Uma Thurman",
+          "character": "Mia Wallace",
+          "photo_url": "https://picsum.photos/seed/thurman/150/150"
+        },
+        {
+          "id": 504,
+          "name": "Bruce Willis",
+          "character": "Butch Coolidge",
+          "photo_url": "https://picsum.photos/seed/willis/150/150"
+        },
+        {
+          "id": 505,
+          "name": "Harvey Keitel",
+          "character": "The Wolf",
+          "photo_url": "https://picsum.photos/seed/keitel/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        6,
+        11,
+        12,
+        14
+      ],
+      "is_featured": false,
+      "is_trending": true,
+      "is_recommended": false
+    },
+    {
+      "id": 6,
+      "title": "Arrival",
+      "tagline": "Why are they here?",
+      "overview": "A linguist works with the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.",
+      "synopsis": "When mysterious spacecraft touch down across the globe, an elite team is put together to investigate, including language expert Louise Banks. Mankind teeters on the verge of global war as everyone scrambles for answers — and to find them, Banks must take a chance that could threaten her life, and quite possibly humanity. Taking nonlinear narrative to dazzling new heights, Arrival is a science fiction masterpiece that explores time, language and what it means to be human.",
+      "poster_url": "https://picsum.photos/seed/arrival/400/600",
+      "backdrop_url": "https://picsum.photos/seed/arrival-bg/1400/800",
+      "release_year": 2016,
+      "duration": "1h 56m",
+      "maturity_rating": "PG-13",
+      "quality": "UHD 4K",
+      "rating": 7.9,
+      "review_count": "680K",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 58
+        },
+        {
+          "stars": 4,
+          "percentage": 22
+        },
+        {
+          "stars": 3,
+          "percentage": 12
+        },
+        {
+          "stars": 2,
+          "percentage": 5
+        },
+        {
+          "stars": 1,
+          "percentage": 3
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Mystery"
+      ],
+      "director": "Denis Villeneuve",
+      "writer": "Eric Heisserer",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 601,
+          "name": "Amy Adams",
+          "character": "Louise Banks",
+          "photo_url": "https://picsum.photos/seed/adams/150/150"
+        },
+        {
+          "id": 602,
+          "name": "Jeremy Renner",
+          "character": "Ian Donnelly",
+          "photo_url": "https://picsum.photos/seed/renner/150/150"
+        },
+        {
+          "id": 603,
+          "name": "Forest Whitaker",
+          "character": "Colonel Weber",
+          "photo_url": "https://picsum.photos/seed/whitaker/150/150"
+        },
+        {
+          "id": 604,
+          "name": "Michael Stuhlbarg",
+          "character": "Agent Halpern",
+          "photo_url": "https://picsum.photos/seed/stuhlbarg/150/150"
+        },
+        {
+          "id": 605,
+          "name": "Mark O'Brien",
+          "character": "Captain Marks",
+          "photo_url": "https://picsum.photos/seed/obrien/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        1,
+        7,
+        9,
+        10
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": true
+    },
+    {
+      "id": 7,
+      "title": "Dune",
+      "tagline": "Beyond fear, destiny awaits",
+      "overview": "A noble family becomes embroiled in a war for control over the galaxy's most valuable asset while its heir becomes troubled by visions of a dark future.",
+      "synopsis": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence — a commodity capable of unlocking humanity's greatest potential — only those who can conquer their fear will survive.",
+      "poster_url": "https://picsum.photos/seed/dune/400/600",
+      "backdrop_url": "https://picsum.photos/seed/dune-bg/1400/800",
+      "release_year": 2021,
+      "duration": "2h 35m",
+      "maturity_rating": "PG-13",
+      "quality": "UHD 4K",
+      "rating": 8,
+      "review_count": "740K",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 60
+        },
+        {
+          "stars": 4,
+          "percentage": 24
+        },
+        {
+          "stars": 3,
+          "percentage": 10
+        },
+        {
+          "stars": 2,
+          "percentage": 4
+        },
+        {
+          "stars": 1,
+          "percentage": 2
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Adventure",
+        "Drama"
+      ],
+      "director": "Denis Villeneuve",
+      "writer": "Jon Spaihts, Denis Villeneuve",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 701,
+          "name": "Timothée Chalamet",
+          "character": "Paul Atreides",
+          "photo_url": "https://picsum.photos/seed/chalamet/150/150"
+        },
+        {
+          "id": 702,
+          "name": "Rebecca Ferguson",
+          "character": "Lady Jessica",
+          "photo_url": "https://picsum.photos/seed/ferguson/150/150"
+        },
+        {
+          "id": 703,
+          "name": "Oscar Isaac",
+          "character": "Duke Leto Atreides",
+          "photo_url": "https://picsum.photos/seed/isaac/150/150"
+        },
+        {
+          "id": 704,
+          "name": "Zendaya",
+          "character": "Chani",
+          "photo_url": "https://picsum.photos/seed/zendaya/150/150"
+        },
+        {
+          "id": 705,
+          "name": "Jason Momoa",
+          "character": "Duncan Idaho",
+          "photo_url": "https://picsum.photos/seed/momoa/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        1,
+        4,
+        6,
+        8
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": true
+    },
+    {
+      "id": 8,
+      "title": "Gravity",
+      "tagline": "Don't let go",
+      "overview": "Two astronauts work together to survive after an accident leaves them stranded in space.",
+      "synopsis": "Dr. Ryan Stone is a brilliant medical engineer on her first shuttle mission with veteran astronaut Matt Kowalski, who is on his last flight before retiring. On a seemingly routine spacewalk, disaster strikes when debris from a satellite collision tears through their shuttle, leaving Stone and Kowalski completely alone — tethered to nothing but each other and spiraling out into the darkness of space. The deafening silence tells them they have lost any link to Earth and any chance for rescue. As fear turns to panic, every gulp of air eats away at what little oxygen is left.",
+      "poster_url": "https://picsum.photos/seed/gravity/400/600",
+      "backdrop_url": "https://picsum.photos/seed/gravity-bg/1400/800",
+      "release_year": 2013,
+      "duration": "1h 31m",
+      "maturity_rating": "PG-13",
+      "quality": "UHD 4K",
+      "rating": 7.7,
+      "review_count": "890K",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 55
+        },
+        {
+          "stars": 4,
+          "percentage": 25
+        },
+        {
+          "stars": 3,
+          "percentage": 12
+        },
+        {
+          "stars": 2,
+          "percentage": 5
+        },
+        {
+          "stars": 1,
+          "percentage": 3
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Alfonso Cuarón",
+      "writer": "Alfonso Cuarón, Jonás Cuarón",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 801,
+          "name": "Sandra Bullock",
+          "character": "Dr. Ryan Stone",
+          "photo_url": "https://picsum.photos/seed/bullock/150/150"
+        },
+        {
+          "id": 802,
+          "name": "George Clooney",
+          "character": "Matt Kowalski",
+          "photo_url": "https://picsum.photos/seed/clooney/150/150"
+        },
+        {
+          "id": 803,
+          "name": "Ed Harris",
+          "character": "Mission Control",
+          "photo_url": "https://picsum.photos/seed/harris/150/150"
+        },
+        {
+          "id": 804,
+          "name": "Orto Ignatiussen",
+          "character": "Shariff",
+          "photo_url": "https://picsum.photos/seed/ignatiussen/150/150"
+        },
+        {
+          "id": 805,
+          "name": "Phaldut Sharma",
+          "character": "Shariff Dasari",
+          "photo_url": "https://picsum.photos/seed/sharma/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        1,
+        6,
+        9,
+        10
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": true
+    },
+    {
+      "id": 9,
+      "title": "Blade Runner 2049",
+      "tagline": "The key to the future is finally unearthed",
+      "overview": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard.",
+      "synopsis": "Officer K, a new blade runner for the Los Angeles Police Department, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. His discovery leads him on a quest to find Rick Deckard, a former blade runner who's been missing for thirty years. K must wrestle with questions about his own identity while uncovering the truth about a child born from an impossible union between a human and a replicant — a child who could change everything.",
+      "poster_url": "https://picsum.photos/seed/bladerunner/400/600",
+      "backdrop_url": "https://picsum.photos/seed/bladerunner-bg/1400/800",
+      "release_year": 2017,
+      "duration": "2h 44m",
+      "maturity_rating": "R",
+      "quality": "UHD 4K",
+      "rating": 8,
+      "review_count": "560K",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 62
+        },
+        {
+          "stars": 4,
+          "percentage": 22
+        },
+        {
+          "stars": 3,
+          "percentage": 10
+        },
+        {
+          "stars": 2,
+          "percentage": 4
+        },
+        {
+          "stars": 1,
+          "percentage": 2
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Mystery"
+      ],
+      "director": "Denis Villeneuve",
+      "writer": "Hampton Fancher, Michael Green",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 901,
+          "name": "Ryan Gosling",
+          "character": "K",
+          "photo_url": "https://picsum.photos/seed/gosling/150/150"
+        },
+        {
+          "id": 902,
+          "name": "Harrison Ford",
+          "character": "Rick Deckard",
+          "photo_url": "https://picsum.photos/seed/ford/150/150"
+        },
+        {
+          "id": 903,
+          "name": "Ana de Armas",
+          "character": "Joi",
+          "photo_url": "https://picsum.photos/seed/dearmas/150/150"
+        },
+        {
+          "id": 904,
+          "name": "Sylvia Hoeks",
+          "character": "Luv",
+          "photo_url": "https://picsum.photos/seed/hoeks/150/150"
+        },
+        {
+          "id": 905,
+          "name": "Robin Wright",
+          "character": "Lieutenant Joshi",
+          "photo_url": "https://picsum.photos/seed/wright/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        4,
+        6,
+        7,
+        10
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": true
+    },
+    {
+      "id": 10,
+      "title": "The Martian",
+      "tagline": "Bring him home",
+      "overview": "An astronaut becomes stranded on Mars after his team assumes him dead and must rely on his ingenuity to find a way to signal Earth that he is alive.",
+      "synopsis": "During a manned mission to Mars, astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meagre supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive. Millions of miles away, NASA and a team of international scientists work tirelessly to bring him home, while his crew makes a bold, dangerous journey back to rescue him.",
+      "poster_url": "https://picsum.photos/seed/martian/400/600",
+      "backdrop_url": "https://picsum.photos/seed/martian-bg/1400/800",
+      "release_year": 2015,
+      "duration": "2h 24m",
+      "maturity_rating": "PG-13",
+      "quality": "UHD 4K",
+      "rating": 8,
+      "review_count": "910K",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 61
+        },
+        {
+          "stars": 4,
+          "percentage": 24
+        },
+        {
+          "stars": 3,
+          "percentage": 10
+        },
+        {
+          "stars": 2,
+          "percentage": 3
+        },
+        {
+          "stars": 1,
+          "percentage": 2
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Adventure"
+      ],
+      "director": "Ridley Scott",
+      "writer": "Drew Goddard",
+      "language": "English CC",
+      "audio": "Dolby Atmos",
+      "cast": [
+        {
+          "id": 1001,
+          "name": "Matt Damon",
+          "character": "Mark Watney",
+          "photo_url": "https://picsum.photos/seed/damon2/150/150"
+        },
+        {
+          "id": 1002,
+          "name": "Jessica Chastain",
+          "character": "Melissa Lewis",
+          "photo_url": "https://picsum.photos/seed/chastain2/150/150"
+        },
+        {
+          "id": 1003,
+          "name": "Kristen Wiig",
+          "character": "Annie Montrose",
+          "photo_url": "https://picsum.photos/seed/wiig/150/150"
+        },
+        {
+          "id": 1004,
+          "name": "Jeff Daniels",
+          "character": "Teddy Sanders",
+          "photo_url": "https://picsum.photos/seed/daniels/150/150"
+        },
+        {
+          "id": 1005,
+          "name": "Michael Peña",
+          "character": "Rick Martinez",
+          "photo_url": "https://picsum.photos/seed/pena/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        1,
+        6,
+        8,
+        9
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": true
+    },
+    {
+      "id": 11,
+      "title": "Ex Machina",
+      "tagline": "What happens to me if I fail your test?",
+      "overview": "A young programmer is selected to participate in a ground-breaking experiment in artificial intelligence by evaluating the human qualities of a breathtaking A.I.",
+      "synopsis": "Caleb Smith, a programmer at an internet giant, wins a contest that gives him a week-long stay at the private mountain estate of the company's brilliant CEO, Nathan Bateman. When he arrives, Caleb is surprised to learn that he is to participate in a unique experiment in which he must interact with the world's first true artificial intelligence, housed in the body of a beautiful robot girl named Ava. But during their sessions, Caleb begins to wonder who is being tested — him or Ava.",
+      "poster_url": "https://picsum.photos/seed/exmachina/400/600",
+      "backdrop_url": "https://picsum.photos/seed/exmachina-bg/1400/800",
+      "release_year": 2014,
+      "duration": "1h 48m",
+      "maturity_rating": "R",
+      "quality": "HD",
+      "rating": 7.7,
+      "review_count": "420K",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 54
+        },
+        {
+          "stars": 4,
+          "percentage": 26
+        },
+        {
+          "stars": 3,
+          "percentage": 13
+        },
+        {
+          "stars": 2,
+          "percentage": 5
+        },
+        {
+          "stars": 1,
+          "percentage": 2
+        }
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Alex Garland",
+      "writer": "Alex Garland",
+      "language": "English CC",
+      "audio": "Dolby Digital",
+      "cast": [
+        {
+          "id": 1101,
+          "name": "Domhnall Gleeson",
+          "character": "Caleb Smith",
+          "photo_url": "https://picsum.photos/seed/gleeson/150/150"
+        },
+        {
+          "id": 1102,
+          "name": "Alicia Vikander",
+          "character": "Ava",
+          "photo_url": "https://picsum.photos/seed/vikander/150/150"
+        },
+        {
+          "id": 1103,
+          "name": "Oscar Isaac",
+          "character": "Nathan Bateman",
+          "photo_url": "https://picsum.photos/seed/isaac2/150/150"
+        },
+        {
+          "id": 1104,
+          "name": "Sonoya Mizuno",
+          "character": "Kyoko",
+          "photo_url": "https://picsum.photos/seed/mizuno/150/150"
+        },
+        {
+          "id": 1105,
+          "name": "Claire Selby",
+          "character": "Lily",
+          "photo_url": "https://picsum.photos/seed/selby/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        4,
+        9,
+        12,
+        15
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": true
+    },
+    {
+      "id": 12,
+      "title": "Fight Club",
+      "tagline": "Mischief. Mayhem. Soap.",
+      "overview": "An insomniac office worker and a devil-may-care soapmaker form an underground fight club that evolves into something much, much more.",
+      "synopsis": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground fight clubs forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion. The unnamed narrator, living a passionless life, meets the intense, charismatic Tyler Durden and together they form a club where men can let out their inner rage — but Tyler has much grander plans in mind.",
+      "poster_url": "https://picsum.photos/seed/fightclub/400/600",
+      "backdrop_url": "https://picsum.photos/seed/fightclub-bg/1400/800",
+      "release_year": 1999,
+      "duration": "2h 19m",
+      "maturity_rating": "R",
+      "quality": "HD",
+      "rating": 8.8,
+      "review_count": "2.2M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 76
+        },
+        {
+          "stars": 4,
+          "percentage": 15
+        },
+        {
+          "stars": 3,
+          "percentage": 6
+        },
+        {
+          "stars": 2,
+          "percentage": 2
+        },
+        {
+          "stars": 1,
+          "percentage": 1
+        }
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": "David Fincher",
+      "writer": "Jim Uhls",
+      "language": "English CC",
+      "audio": "Dolby Digital",
+      "cast": [
+        {
+          "id": 1201,
+          "name": "Brad Pitt",
+          "character": "Tyler Durden",
+          "photo_url": "https://picsum.photos/seed/pitt/150/150"
+        },
+        {
+          "id": 1202,
+          "name": "Edward Norton",
+          "character": "The Narrator",
+          "photo_url": "https://picsum.photos/seed/norton/150/150"
+        },
+        {
+          "id": 1203,
+          "name": "Helena Bonham Carter",
+          "character": "Marla Singer",
+          "photo_url": "https://picsum.photos/seed/carter/150/150"
+        },
+        {
+          "id": 1204,
+          "name": "Meat Loaf",
+          "character": "Robert Paulson",
+          "photo_url": "https://picsum.photos/seed/meatloaf/150/150"
+        },
+        {
+          "id": 1205,
+          "name": "Zach Grenier",
+          "character": "Richard Chesler",
+          "photo_url": "https://picsum.photos/seed/grenier/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        5,
+        11,
+        14,
+        15
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": false
+    },
+    {
+      "id": 13,
+      "title": "The Shawshank Redemption",
+      "tagline": "Fear can hold you prisoner. Hope can set you free.",
+      "overview": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "synopsis": "Andy Dufresne, a successful banker, is sentenced to two consecutive life terms in prison for the murders of his wife and her lover, despite his claims of innocence. Set in the 1940s, the film follows Andy's experiences at Shawshank State Penitentiary where he befriends a fellow prisoner, contraband smuggler Ellis Boyd Red Redding. Over the years, Andy's resourcefulness slowly earns him the respect of his fellow inmates and even the warden, but all while he works quietly toward his ultimate goal.",
+      "poster_url": "https://picsum.photos/seed/shawshank/400/600",
+      "backdrop_url": "https://picsum.photos/seed/shawshank-bg/1400/800",
+      "release_year": 1994,
+      "duration": "2h 22m",
+      "maturity_rating": "R",
+      "quality": "HD",
+      "rating": 9.3,
+      "review_count": "2.8M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 88
+        },
+        {
+          "stars": 4,
+          "percentage": 8
+        },
+        {
+          "stars": 3,
+          "percentage": 3
+        },
+        {
+          "stars": 2,
+          "percentage": 1
+        },
+        {
+          "stars": 1,
+          "percentage": 0
+        }
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "director": "Frank Darabont",
+      "writer": "Frank Darabont",
+      "language": "English CC",
+      "audio": "Dolby Digital",
+      "cast": [
+        {
+          "id": 1301,
+          "name": "Tim Robbins",
+          "character": "Andy Dufresne",
+          "photo_url": "https://picsum.photos/seed/robbins/150/150"
+        },
+        {
+          "id": 1302,
+          "name": "Morgan Freeman",
+          "character": "Ellis Redding",
+          "photo_url": "https://picsum.photos/seed/freeman/150/150"
+        },
+        {
+          "id": 1303,
+          "name": "Bob Gunton",
+          "character": "Warden Norton",
+          "photo_url": "https://picsum.photos/seed/gunton/150/150"
+        },
+        {
+          "id": 1304,
+          "name": "William Sadler",
+          "character": "Heywood",
+          "photo_url": "https://picsum.photos/seed/sadler/150/150"
+        },
+        {
+          "id": 1305,
+          "name": "Clancy Brown",
+          "character": "Captain Hadley",
+          "photo_url": "https://picsum.photos/seed/brown/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        5,
+        12,
+        14,
+        15
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": false
+    },
+    {
+      "id": 14,
+      "title": "Goodfellas",
+      "tagline": "Three decades of the mob seen through the eyes of a street-wise kid",
+      "overview": "The story of Henry Hill and his life in the mob, covering his relationship with his wife Karen Hill and his mob partners Jimmy Conway and Tommy DeVito.",
+      "synopsis": "Henry Hill always wanted to be a gangster. Growing up in Brooklyn, New York, Henry idolizes the neighborhood mobsters and dreams of the lavish lifestyle they lead. After impressing local mob boss Paulie Cicero with his street smarts, Henry is taken under his wing. As he rises in the ranks of the mob alongside partners Jimmy Conway and Tommy DeVito, Henry experiences the glamour and the violence that comes with mob life — until the day the FBI closes in.",
+      "poster_url": "https://picsum.photos/seed/goodfellas/400/600",
+      "backdrop_url": "https://picsum.photos/seed/goodfellas-bg/1400/800",
+      "release_year": 1990,
+      "duration": "2h 25m",
+      "maturity_rating": "R",
+      "quality": "HD",
+      "rating": 8.7,
+      "review_count": "1.1M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 73
+        },
+        {
+          "stars": 4,
+          "percentage": 16
+        },
+        {
+          "stars": 3,
+          "percentage": 7
+        },
+        {
+          "stars": 2,
+          "percentage": 3
+        },
+        {
+          "stars": 1,
+          "percentage": 1
+        }
+      ],
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "director": "Martin Scorsese",
+      "writer": "Nicholas Pileggi, Martin Scorsese",
+      "language": "English CC",
+      "audio": "Dolby Digital",
+      "cast": [
+        {
+          "id": 1401,
+          "name": "Ray Liotta",
+          "character": "Henry Hill",
+          "photo_url": "https://picsum.photos/seed/liotta/150/150"
+        },
+        {
+          "id": 1402,
+          "name": "Robert De Niro",
+          "character": "Jimmy Conway",
+          "photo_url": "https://picsum.photos/seed/deniro/150/150"
+        },
+        {
+          "id": 1403,
+          "name": "Joe Pesci",
+          "character": "Tommy DeVito",
+          "photo_url": "https://picsum.photos/seed/pesci/150/150"
+        },
+        {
+          "id": 1404,
+          "name": "Lorraine Bracco",
+          "character": "Karen Hill",
+          "photo_url": "https://picsum.photos/seed/bracco/150/150"
+        },
+        {
+          "id": 1405,
+          "name": "Paul Sorvino",
+          "character": "Paulie Cicero",
+          "photo_url": "https://picsum.photos/seed/sorvino/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        5,
+        12,
+        13,
+        15
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": false
+    },
+    {
+      "id": 15,
+      "title": "The Silence of the Lambs",
+      "tagline": "To enter the mind of a killer she must challenge the mind of a madman",
+      "overview": "A young FBI cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer.",
+      "synopsis": "Clarice Starling is a top student at the FBI's training academy. Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism. Crawford believes that Lecter may provide psychological insights and advice that will help them catch another serial killer, known only as Buffalo Bill, who skins his victims. Clarice must first convince Lecter to cooperate — which he will, at a price.",
+      "poster_url": "https://picsum.photos/seed/silencelambs/400/600",
+      "backdrop_url": "https://picsum.photos/seed/silencelambs-bg/1400/800",
+      "release_year": 1991,
+      "duration": "1h 58m",
+      "maturity_rating": "R",
+      "quality": "HD",
+      "rating": 8.6,
+      "review_count": "1.4M",
+      "rating_breakdown": [
+        {
+          "stars": 5,
+          "percentage": 69
+        },
+        {
+          "stars": 4,
+          "percentage": 19
+        },
+        {
+          "stars": 3,
+          "percentage": 8
+        },
+        {
+          "stars": 2,
+          "percentage": 3
+        },
+        {
+          "stars": 1,
+          "percentage": 1
+        }
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": "Jonathan Demme",
+      "writer": "Ted Tally",
+      "language": "English CC",
+      "audio": "Dolby Digital",
+      "cast": [
+        {
+          "id": 1501,
+          "name": "Jodie Foster",
+          "character": "Clarice Starling",
+          "photo_url": "https://picsum.photos/seed/foster/150/150"
+        },
+        {
+          "id": 1502,
+          "name": "Anthony Hopkins",
+          "character": "Hannibal Lecter",
+          "photo_url": "https://picsum.photos/seed/hopkins/150/150"
+        },
+        {
+          "id": 1503,
+          "name": "Scott Glenn",
+          "character": "Jack Crawford",
+          "photo_url": "https://picsum.photos/seed/glenn/150/150"
+        },
+        {
+          "id": 1504,
+          "name": "Ted Levine",
+          "character": "Buffalo Bill",
+          "photo_url": "https://picsum.photos/seed/levine/150/150"
+        },
+        {
+          "id": 1505,
+          "name": "Anthony Heald",
+          "character": "Dr. Chilton",
+          "photo_url": "https://picsum.photos/seed/heald/150/150"
+        }
+      ],
+      "similar_movie_ids": [
+        5,
+        12,
+        13,
+        14
+      ],
+      "is_featured": false,
+      "is_trending": false,
+      "is_recommended": false
+    }
+  ],
+  "favorites": [],
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex Johnson",
+      "email": "alex@webflix.com",
+      "password": "hashed_password_here",
+      "avatar_url": "https://picsum.photos/seed/alex/100/100"
+    }
+  ]
+}
