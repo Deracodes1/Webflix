@@ -1,4 +1,5 @@
-import { Component, OnInit, OnDestroy, signal } from '@angular/core';
+import { AuthService } from './../../services/auth.service';
+import { Component, OnInit, OnDestroy, signal, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 
@@ -11,7 +12,8 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 export class NavbarComponent implements OnInit, OnDestroy {
   isScrolled = signal(false);
   mobileMenuOpen = signal(false);
-
+  authService = inject(AuthService);
+  isLoggedIn = this.authService.isLoggedIn();
   ngOnInit(): void {
     window.addEventListener('scroll', this.onScroll);
   }

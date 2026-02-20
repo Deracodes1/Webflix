@@ -36,11 +36,7 @@
           "percentage": 2
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Drama",
-        "Adventure"
-      ],
+      "genres": ["Sci-Fi", "Drama", "Adventure"],
       "director": "Christopher Nolan",
       "writer": "Jonathan Nolan, Christopher Nolan",
       "language": "English CC",
@@ -77,12 +73,7 @@
           "photo_url": "https://picsum.photos/seed/damon/150/150"
         }
       ],
-      "similar_movie_ids": [
-        2,
-        5,
-        7,
-        10
-      ],
+      "similar_movie_ids": [2, 5, 7, 10],
       "is_featured": true,
       "is_trending": true,
       "is_recommended": false
@@ -123,11 +114,7 @@
           "percentage": 1
         }
       ],
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
+      "genres": ["Action", "Crime", "Drama"],
       "director": "Christopher Nolan",
       "writer": "Jonathan Nolan, Christopher Nolan",
       "language": "English CC",
@@ -164,12 +151,7 @@
           "photo_url": "https://picsum.photos/seed/gyllenhaal/150/150"
         }
       ],
-      "similar_movie_ids": [
-        1,
-        3,
-        6,
-        11
-      ],
+      "similar_movie_ids": [1, 3, 6, 11],
       "is_featured": false,
       "is_trending": true,
       "is_recommended": false
@@ -210,11 +192,7 @@
           "percentage": 1
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Action",
-        "Thriller"
-      ],
+      "genres": ["Sci-Fi", "Action", "Thriller"],
       "director": "Christopher Nolan",
       "writer": "Christopher Nolan",
       "language": "English CC",
@@ -251,12 +229,7 @@
           "photo_url": "https://picsum.photos/seed/watanabe/150/150"
         }
       ],
-      "similar_movie_ids": [
-        1,
-        2,
-        4,
-        8
-      ],
+      "similar_movie_ids": [1, 2, 4, 8],
       "is_featured": false,
       "is_trending": true,
       "is_recommended": true
@@ -297,10 +270,7 @@
           "percentage": 2
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
+      "genres": ["Sci-Fi", "Action"],
       "director": "The Wachowskis",
       "writer": "Lilly Wachowski, Lana Wachowski",
       "language": "English CC",
@@ -337,12 +307,7 @@
           "photo_url": "https://picsum.photos/seed/pantoliano/150/150"
         }
       ],
-      "similar_movie_ids": [
-        3,
-        5,
-        9,
-        13
-      ],
+      "similar_movie_ids": [3, 5, 9, 13],
       "is_featured": false,
       "is_trending": true,
       "is_recommended": false
@@ -383,11 +348,7 @@
           "percentage": 1
         }
       ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
+      "genres": ["Crime", "Drama", "Thriller"],
       "director": "Quentin Tarantino",
       "writer": "Quentin Tarantino",
       "language": "English CC",
@@ -424,12 +385,7 @@
           "photo_url": "https://picsum.photos/seed/keitel/150/150"
         }
       ],
-      "similar_movie_ids": [
-        6,
-        11,
-        12,
-        14
-      ],
+      "similar_movie_ids": [6, 11, 12, 14],
       "is_featured": false,
       "is_trending": true,
       "is_recommended": false
@@ -470,11 +426,7 @@
           "percentage": 3
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Drama",
-        "Mystery"
-      ],
+      "genres": ["Sci-Fi", "Drama", "Mystery"],
       "director": "Denis Villeneuve",
       "writer": "Eric Heisserer",
       "language": "English CC",
@@ -511,12 +463,7 @@
           "photo_url": "https://picsum.photos/seed/obrien/150/150"
         }
       ],
-      "similar_movie_ids": [
-        1,
-        7,
-        9,
-        10
-      ],
+      "similar_movie_ids": [1, 7, 9, 10],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": true
@@ -557,11 +504,7 @@
           "percentage": 2
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Adventure",
-        "Drama"
-      ],
+      "genres": ["Sci-Fi", "Adventure", "Drama"],
       "director": "Denis Villeneuve",
       "writer": "Jon Spaihts, Denis Villeneuve",
       "language": "English CC",
@@ -598,12 +541,7 @@
           "photo_url": "https://picsum.photos/seed/momoa/150/150"
         }
       ],
-      "similar_movie_ids": [
-        1,
-        4,
-        6,
-        8
-      ],
+      "similar_movie_ids": [1, 4, 6, 8],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": true
@@ -644,11 +582,7 @@
           "percentage": 3
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Drama",
-        "Thriller"
-      ],
+      "genres": ["Sci-Fi", "Drama", "Thriller"],
       "director": "Alfonso Cuarón",
       "writer": "Alfonso Cuarón, Jonás Cuarón",
       "language": "English CC",
@@ -685,12 +619,7 @@
           "photo_url": "https://picsum.photos/seed/sharma/150/150"
         }
       ],
-      "similar_movie_ids": [
-        1,
-        6,
-        9,
-        10
-      ],
+      "similar_movie_ids": [1, 6, 9, 10],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": true
@@ -731,11 +660,7 @@
           "percentage": 2
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Drama",
-        "Mystery"
-      ],
+      "genres": ["Sci-Fi", "Drama", "Mystery"],
       "director": "Denis Villeneuve",
       "writer": "Hampton Fancher, Michael Green",
       "language": "English CC",
@@ -772,12 +697,7 @@
           "photo_url": "https://picsum.photos/seed/wright/150/150"
         }
       ],
-      "similar_movie_ids": [
-        4,
-        6,
-        7,
-        10
-      ],
+      "similar_movie_ids": [4, 6, 7, 10],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": true
@@ -818,11 +738,7 @@
           "percentage": 2
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Drama",
-        "Adventure"
-      ],
+      "genres": ["Sci-Fi", "Drama", "Adventure"],
       "director": "Ridley Scott",
       "writer": "Drew Goddard",
       "language": "English CC",
@@ -859,12 +775,7 @@
           "photo_url": "https://picsum.photos/seed/pena/150/150"
         }
       ],
-      "similar_movie_ids": [
-        1,
-        6,
-        8,
-        9
-      ],
+      "similar_movie_ids": [1, 6, 8, 9],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": true
@@ -905,11 +816,7 @@
           "percentage": 2
         }
       ],
-      "genres": [
-        "Sci-Fi",
-        "Drama",
-        "Thriller"
-      ],
+      "genres": ["Sci-Fi", "Drama", "Thriller"],
       "director": "Alex Garland",
       "writer": "Alex Garland",
       "language": "English CC",
@@ -946,12 +853,7 @@
           "photo_url": "https://picsum.photos/seed/selby/150/150"
         }
       ],
-      "similar_movie_ids": [
-        4,
-        9,
-        12,
-        15
-      ],
+      "similar_movie_ids": [4, 9, 12, 15],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": true
@@ -992,10 +894,7 @@
           "percentage": 1
         }
       ],
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
+      "genres": ["Drama", "Thriller"],
       "director": "David Fincher",
       "writer": "Jim Uhls",
       "language": "English CC",
@@ -1032,12 +931,7 @@
           "photo_url": "https://picsum.photos/seed/grenier/150/150"
         }
       ],
-      "similar_movie_ids": [
-        5,
-        11,
-        14,
-        15
-      ],
+      "similar_movie_ids": [5, 11, 14, 15],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": false
@@ -1078,9 +972,7 @@
           "percentage": 0
         }
       ],
-      "genres": [
-        "Drama"
-      ],
+      "genres": ["Drama"],
       "director": "Frank Darabont",
       "writer": "Frank Darabont",
       "language": "English CC",
@@ -1117,12 +1009,7 @@
           "photo_url": "https://picsum.photos/seed/brown/150/150"
         }
       ],
-      "similar_movie_ids": [
-        5,
-        12,
-        14,
-        15
-      ],
+      "similar_movie_ids": [5, 12, 14, 15],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": false
@@ -1163,10 +1050,7 @@
           "percentage": 1
         }
       ],
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
+      "genres": ["Crime", "Drama"],
       "director": "Martin Scorsese",
       "writer": "Nicholas Pileggi, Martin Scorsese",
       "language": "English CC",
@@ -1203,12 +1087,7 @@
           "photo_url": "https://picsum.photos/seed/sorvino/150/150"
         }
       ],
-      "similar_movie_ids": [
-        5,
-        12,
-        13,
-        15
-      ],
+      "similar_movie_ids": [5, 12, 13, 15],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": false
@@ -1249,11 +1128,7 @@
           "percentage": 1
         }
       ],
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
+      "genres": ["Crime", "Drama", "Thriller"],
       "director": "Jonathan Demme",
       "writer": "Ted Tally",
       "language": "English CC",
@@ -1290,12 +1165,7 @@
           "photo_url": "https://picsum.photos/seed/heald/150/150"
         }
       ],
-      "similar_movie_ids": [
-        5,
-        12,
-        13,
-        14
-      ],
+      "similar_movie_ids": [5, 12, 13, 14],
       "is_featured": false,
       "is_trending": false,
       "is_recommended": false
@@ -1307,8 +1177,7 @@
       "id": 1,
       "name": "Alex Johnson",
       "email": "alex@webflix.com",
-      "password": "hashed_password_here",
-      "avatar_url": "https://picsum.photos/seed/alex/100/100"
+      "password": "hashed_password_here"
     }
   ]
 }

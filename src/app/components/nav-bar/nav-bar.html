@@ -34,16 +34,33 @@
 
       <!-- Right: Avatar + Hamburger -->
       <div class="flex items-center gap-3 md:gap-5">
-        <!-- User avatar -->
+        <!-- User welcome message -->
         <div class="flex items-center gap-2 cursor-pointer group">
-          <p class="hidden lg:block text-sm text-gray-300 group-hover:text-white transition-colors">
-            Welcome,
-          </p>
-          <span
-            class="hidden lg:block text-sm text-gray-300 group-hover:text-white transition-colors"
-          >
-            Alex.
-          </span>
+          @if (isLoggedIn) {
+            <p
+              class="hidden lg:block text-sm text-gray-300 group-hover:text-white transition-colors"
+            >
+              Welcome,
+            </p>
+            <span
+              class="hidden lg:block text-sm text-gray-300 group-hover:text-white transition-colors"
+            >
+              Alex.
+            </span>
+          } @else {
+            <li
+              routerLink="signin"
+              class="hidden lg:block text-sm text-gray-300 group-hover:text-white transition-colors"
+            >
+              Sign In
+            </li>
+            <li
+              routerLink="signup"
+              class="hidden lg:block text-sm text-gray-300 group-hover:text-white transition-colors"
+            >
+              sign Up
+            </li>
+          }
         </div>
 
         <!-- Hamburger — mobile only -->
@@ -83,6 +100,24 @@
           (click)="closeMobileMenu()"
         >
           My List
+        </a>
+        <a
+          routerLink="/signin"
+          routerLinkActive="text-white font-semibold"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="text-gray-300 hover:text-white text-sm px-1"
+          (click)="closeMobileMenu()"
+        >
+          sign in
+        </a>
+        <a
+          routerLink="/signup"
+          routerLinkActive="text-white font-semibold"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="text-gray-300 hover:text-white text-sm px-1"
+          (click)="closeMobileMenu()"
+        >
+          Sign up
         </a>
       </nav>
     }

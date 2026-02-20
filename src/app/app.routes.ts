@@ -1,4 +1,6 @@
 import { Routes } from '@angular/router';
+import { authorizedGuard } from './Guards/authorized-guard';
+import { unauthorizedGuard } from './Guards/unauthorized-guard';
 
 export const routes: Routes = [
   {
@@ -16,13 +18,19 @@ export const routes: Routes = [
   },
   {
     path: 'favorites',
+    canActivate: [authorizedGuard],
     loadComponent: () => import('./pages/favorites/favorites').then((m) => m.FavoritesComponent),
   },
-  // {
-  //   path: 'signup',
-  //   loadComponent: () =>
-  //     import('./pages/signup/signup.component').then(m => m.SignupComponent)
-  // },
+  {
+    path: 'signup',
+    canActivate: [unauthorizedGuard],
+    loadComponent: () => import('./auth/signup/signup').then((m) => m.SignupComponent),
+  },
+  {
+    path: 'signin',
+    canActivate: [unauthorizedGuard],
+    loadComponent: () => import('./auth/signin/signin').then((m) => m.SigninComponent),
+  },
   {
     path: '**',
     redirectTo: '',
