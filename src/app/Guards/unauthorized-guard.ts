@@ -4,8 +4,8 @@ import { AuthService } from '../services/auth.service';
 export const unauthorizedGuard: CanActivateFn = (route, state) => {
   const authService = inject(AuthService);
   const router = inject(Router);
-  console.log(authService.isLoggedIn());
-  if (authService.isLoggedIn() === true) {
+
+  if (authService.checkAuthStatus() === true) {
     return router.parseUrl('/Home');
   }
   return true;

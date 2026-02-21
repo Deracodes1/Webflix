@@ -4,16 +4,12 @@ import { AuthService } from '../services/auth.service';
 
 export const authInterceptor: HttpInterceptorFn = (req, next) => {
   const authService = inject(AuthService);
-  const isLoggedIn = authService.isLoggedIn;
-  const raWcurrentUser = localStorage.getItem('user');
-  const modifiedUser = JSON.parse(raWcurrentUser!);
-  // console.log(isLoggedIn());
-  // console.log(modifiedUser);
-  if (isLoggedIn() && modifiedUser) {
+  const user = authService.currentUser();
+  if (authService.checkAuthStatus() && user) {
     const modifiedRequest = req.clone({
       setHeaders: {
-        Authorization: `Bearer JWT+${modifiedUser.email}`,
-        'X-User-Email': `${modifiedUser.email}`,
+        Authorization: `Bearer JWT+${user.email}`,
+        'X-User-Email': `${user.email}`,
       },
     });
     return next(modifiedRequest);

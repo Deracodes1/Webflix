@@ -1,4 +1,4 @@
-import { Injectable, inject, signal } from '@angular/core';
+import { Injectable, inject, signal, computed } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Router } from '@angular/router';
 import { tap, map } from 'rxjs/operators';
@@ -20,15 +20,30 @@ export class AuthService {
   private router = inject(Router);
   private baseUrl = `${environment.apiUrl}/users`;
 
-  private currentUser = signal<User | null>(null);
-  readonly currentUser$ = this.currentUser.asReadonly();
-  isLoggedIn = signal(false);
-
+  // Initialize by reading from storage immediately
+  private userSignal = signal<User | null>(this.getStoredUser());
+  // Helper to get the current user object
+  currentUser = computed(() => this.userSignal());
+  // Automatically stays in sync with userSignal
+  isLoggedIn = computed(() => !!this.currentUser());
+  private getStoredUser() {
+    const data = localStorage.getItem('user_data');
+    return data ? JSON.parse(data) : null;
+  }
+  // this method is to test for edge cases for maybe scenarios of manual deletion of user
+  // local storage
+  checkAuthStatus(): boolean {
+    const data = localStorage.getItem('user_data');
+    if (!data && this.isLoggedIn()) {
+      this.signOut();
+      return false;
+    }
+    return this.isLoggedIn();
+  }
   signUp(payload: SignUpPayload): Observable<User> {
     return this.http.post<User>(this.baseUrl, payload).pipe(
       tap((user) => {
-        this.currentUser.set(user);
-        this.isLoggedIn.set(true);
+        this.userSignal.set(user);
       }),
     );
   }
@@ -42,9 +57,8 @@ export class AuthService {
         return user;
       }),
       tap((user) => {
-        this.currentUser.set(user);
-        this.isLoggedIn.set(true);
-        localStorage.setItem('user', JSON.stringify(this.currentUser()));
+        this.userSignal.set(user);
+        localStorage.setItem('user_data', JSON.stringify(this.currentUser()));
       }),
     );
   }
@@ -83,8 +97,8 @@ export class AuthService {
   // POST instead of GET, backend does all the work
   // this.http.post<{ token: string, user: User }>('/auth/login', { email, password })
   signOut(): void {
-    this.currentUser.set(null);
-    this.isLoggedIn.set(false);
+    this.userSignal.set(null);
+    localStorage.removeItem('user_data');
     this.router.navigate(['/']);
   }
 }
